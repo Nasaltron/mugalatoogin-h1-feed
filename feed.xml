@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>MUGFEED</title><link>https://example.com/</link><description>d</description>
+<item><title>MUGITEM1</title><link>javascript:alert(document.domain)</link><description>MUGDESC1</description><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item>
+<item><title>MUGITEM2"&gt;&lt;u&gt;UUU&lt;/u&gt;&lt;img src=x onerror=alert(1)&gt;</title><link>https://example.com/2</link><description>MUGDESC2</description><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item>
+<item><title>MUGITEM3</title><link>https://example.com/3" onmouseover="alert(4)</link><description>MUGDESC3</description><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item>
+</channel></rss>
