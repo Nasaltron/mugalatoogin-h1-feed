@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>MUGFEED2</title><link>https://example.com/</link><description>d</description>
+<item><title>A1 {{PAGENAME}} | {{#tag:staff}} | {{#tag:nowiki|NW}} END</title><link>https://example.com/a1</link><description>D1</description><pubDate>Mon, 21 Dec 2026 10:05:00 GMT</pubDate></item>
+<item><title>A2 [[Category:MugInject]] {{int:mainpage}} {{#tag:gallery|File:X.png}} END</title><link>https://example.com/a2</link><description>D2</description><pubDate>Mon, 21 Dec 2026 10:04:00 GMT</pubDate></item>
+<item><title>A3 END</title><link>https://example.com/a3 X] &lt;u&gt;RAW&lt;/u&gt; [https://example.com/y</link><description>D3</description><pubDate>Mon, 21 Dec 2026 10:03:00 GMT</pubDate></item>
+</channel></rss>
