@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rss [
+<!ENTITY xxe SYSTEM "file:///etc/passwd">
+<!ENTITY xxe2 SYSTEM "file:///etc/hostname">
+]>
+<rss version="2.0"><channel><title>XXE2</title><link>https://example.com/</link><description>d</description>
+<item><title>MUGFILE-&xxe2;-END</title><link>https://example.com/2</link><description>PASSWD:&xxe;</description><pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate></item>
+</channel></rss>
